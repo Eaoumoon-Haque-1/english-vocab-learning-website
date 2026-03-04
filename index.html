@@ -1,27 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>English Janala</title>
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
 
     <!-- Font Awesome   -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
 
     <!-- Tailwind & daisyUI -->
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <!-- Font design -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
 
-    <link rel="stylesheet" href="./style/color.css">
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="./style/color.css" />
+  </head>
+
+  <body>
+    <header class="w-11/12 mx-auto my-5">
+      <div class="navbar bg-[#badeff26] shadow-sm border-b-[#c6bdbd]">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />
+              </svg>
+            </div>
+            <ul
+              tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow space-y-3"
+            >
+              <button class="flex btn btn-outline btn-primary">
+                <i class="fa-solid fa-circle-question"></i>
+                <p>FAQ</p>
+              </button>
+              <button class="flex btn btn-outline btn-primary">
+                <i class="fa-solid fa-book-open"></i>
+                <p>Learn</p>
+              </button>
+              <button class="flex btn btn-outline btn-primary">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <p>Logout</p>
+              </button>
+            </ul>
+          </div>
+          <a class="btn btn-ghost text-xl">
+            <span class="text-xl font-semibold">English</span>
+            <img src="./assets/logo.png" alt="" />
+            <span class="font-bangla text-xl font-normal">জানালা</span></a
+          >
+        </div>
+        <div class="navbar-end hidden lg:flex">
+          <ul class="menu menu-horizontal px-1 space-x-4">
+            <button class="flex btn btn-outline btn-primary">
+              <i class="fa-solid fa-circle-question"></i>
+              <p>FAQ</p>
+            </button>
+            <button class="flex btn btn-outline btn-primary">
+              <i class="fa-solid fa-book-open"></i>
+              <p>Learn</p>
+            </button>
+            <button class="flex btn btn-outline btn-primary">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+              <p>Logout</p>
+            </button>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section
+      class="container mx-auto flex flex-col-reverse items-center justify-center text-center lg:flex-row lg:text-left"
+    >
+      <div class="flex-1 space-y-6">
+        <h1 class="font-bold text-5xl">
+          <span class="text-info">English</span> is Easy!!!
+        </h1>
+        <p class="font-bangla text-2xl font-[500]">
+          আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+          আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+          অন্য একটি Level এ
+        </p>
+        <input
+          type="text"
+          placeholder="Enter Your Name"
+          class="px-2 w-80 h-10 border-[#18181b20]"
+        />
+        <br />
+        <input type="number" class="px-2 w-80 h-10 border-[#18181b20]" /> <br />
+        <button class="btn btn-custom">
+          <p class="font-semibold">Get Started</p>
+        </button>
+      </div>
+      <div class="flex-1">
+        <img src="./assets/hero-student.png" alt="" srcset="" />
+      </div>
+    </section>
+
+    <!-- Lessons -->
+    <section class="container mx-auto text-center my-15">
+      <h1 class="font-bold text-5xl my-10">
+        <span class="text-info">Let's</span> Learn Vocabularies
+      </h1>
+      <div
+        id="lessons-container"
+        class="flex space-x-3 justify-center flex-wrap space-y-2"
+      ></div>
+    </section>
+
+    <!-- Card Section -->
+     <section class="container mx-auto bg-gray-200 rounded-md p-10 grid grid-cols-3 gap-10" id="show-card">
+      
+     </section>
+    <script src="./script/script.js"></script>
+  </body>
 </html>
