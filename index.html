@@ -36,7 +36,7 @@
   </head>
 
   <body>
-    <header class=" my-5">
+    <header class="my-5">
       <div class="navbar bg-[#badeff26] shadow-sm border-b-[#c6bdbd]">
         <div class="navbar-start">
           <div class="dropdown">
@@ -100,7 +100,8 @@
     </header>
     <!-- Hero Section -->
     <section
-      class="w-11/12 mx-auto flex flex-col-reverse items-center justify-center text-center lg:flex-row lg:text-left">
+      class="w-11/12 mx-auto flex flex-col-reverse items-center justify-center text-center lg:flex-row lg:text-left"
+    >
       <div class="flex-1 space-y-6">
         <h1 class="font-bold text-5xl">
           <span class="text-info">English</span> is Easy!!!
@@ -138,9 +139,34 @@
     </section>
 
     <!-- Card Section -->
-     <section class="w-11/12 mx-auto bg-gray-200 rounded-md p-10 grid grid-cols-1 lg:grid-cols-3 gap-10" id="show-card">
-      
-     </section>
+    <section
+      class="w-11/12 mx-auto bg-gray-200 rounded-md p-10 grid grid-cols-1 lg:grid-cols-3 gap-10"
+      id="show-card"
+    >
+      <div class="col-span-full text-center lg:pt-24 pb-16">
+        <p class="font-bangla text-[14px]">
+          আপনি এখনো কোন Lesson Select করেন ন
+        </p>
+        <h2 class="font-bangla text-4xl font-[500]">
+          একটি Lesson Select করুন।
+        </h2>
+      </div>
+    </section>
+    <!-- Open the modal using ID.showModal() method -->
+    <!-- <button class="btn" onclick="wordModal.showModal()">open modal</button> -->
+    <dialog id="wordModal" class="modal modal-bottom sm:modal-middle">
+      <div class="modal-box">
+        <div id="modal-info" class="space-y-[10px]">
+         
+        </div>
+        <div class="modal-action">
+          <form method="dialog">
+            <!-- if there is a button in form, it will close the modal -->
+            <button class="btn btn-custom">Complete Learning</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
     <script src="./script/script.js"></script>
   </body>
 </html>
